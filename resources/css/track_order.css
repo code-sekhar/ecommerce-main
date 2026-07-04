@@ -1,0 +1,113 @@
+/* .track-order-page {
+  max-width: 800px;
+}
+
+.progress-section {
+  position: relative;
+}
+
+.progress-section .circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+}
+
+.progress-section .connector {
+ position: absolute;
+    top: 35%;
+    left: -0.5%;
+    right: -0.5%;
+    height: 3px;
+    background-color: #dee2e6;
+    z-index: 1;
+}
+
+.order-item {
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 15px;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.order-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.text-center.flex-fill.position-relative.steep_points:nth-child(1) .circle.bg-success.mx-auto.controll_offseted_circle {
+    margin: inherit !important;
+} */
+
+.track-order-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ---- Progress Section ---- */
+.progress-section {
+  position: relative;
+}
+
+.progress-container {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.steep_points {
+  text-align: center;
+  flex: 1;
+  position: relative;
+}
+
+/* Circle style */
+.circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+}
+
+/* Connector Line — one continuous line behind all circles */
+.progress-line {
+  position: absolute;
+  top: 38%;
+  left: 9%;
+  width: 82%;
+  height: 3px;
+  background-color: #dee2e6;
+  z-index: 1;
+}
+
+/* ---- Order Item ---- */
+.order-item {
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 15px;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.order-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+/* .text-center.flex-fill.position-relative.steep_points:nth-child(1) .circle.bg-success.mx-auto.controll_offseted_circle {
+    margin: inherit !important;
+} */
+.steep_points:nth-child(1) .controll_steeper.circle.bg-success{
+    /* margin-left: 0 !important; */
+    margin: inherit !important;
+}

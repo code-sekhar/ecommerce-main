@@ -1,0 +1,160 @@
+@import url('https://fonts.cdnfonts.com/css/hk-groteks');
+.slider_section {
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+    position: relative;
+    color: white;
+}
+
+.slider_content .slider_subtitle {
+    color: var(--White, #FFF);
+    font-family: "HK Grotesk";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 30px; /* 100% */
+}
+.adds_card_content {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+}
+.slider_content .slider_title {
+    color: var(--White, #FFF);
+    font-family: "HK Grotesk";
+    font-size: 63px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 63px; /* 100% */
+}
+
+.shop_now_btn {
+    border-radius: 8px;
+    background: #E20926;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1; /* 111.111% */
+    display: flex;
+    align-content: center;
+    gap: 10px;
+}
+span.text_btns {
+    display: flex;
+    align-items: center;
+}
+.slider_img_wrapper img {
+    width: 100%;
+    max-width: 380px;
+}
+
+.custom_dots {
+    bottom: 30px;
+    left: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.custom_dots .current_number,
+.custom_dots .total_number {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.custom_dots .current_number {
+    color: #c5c5c5;
+}
+
+.custom_dots .total_number {
+    color: #e90027;
+}
+
+.custom_dots .progress_line {
+    width: 60px;
+    height: 3px;
+    background-color: #c5c5c5;
+    position: relative;
+    overflow: hidden;
+}
+
+.custom_dots .progress_fill {
+    height: 100%;
+    background-color: #e90027;
+    transition: width 0.4s ease;
+}
+/*Image*/
+.slider_img_wrapper {
+    width: 500px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.slider_pocket {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    width: 100%;
+    height: 100%;
+}
+
+
+.slider_img_wrapper>img {
+    width: 100% !important;
+}
+p.slider_desc {
+    color: #FFF;
+    font-family: Oregano;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 92.857% */
+}
+p.slider_desc>label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+p.slider_desc{
+    display: flex;
+    margin-bottom: 35px;
+}
+.inner_brand_logo span img {
+    width: 118px;
+    margin: 0px auto;
+}
+
+.inner_brand_logo {
+    text-align: center;
+}
+
+.inner_brand_logo span {
+    text-align: center;
+}
+
+.brand_card_inner {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.product_cards {
+    margin-bottom: 30px;
+}
+.new_arrival_section {
+    padding-top: 70px;
+}
+.product_heading {
+    height: 50px;
+}
+

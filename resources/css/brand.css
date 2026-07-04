@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+.brand_card {
+    border-radius: 16px;
+    border: 1px solid #E9E9E9;
+    background: #FFF;
+    overflow: hidden;
+    padding: 20px;
+    text-align: center;
+}
+
+.brand_title>h4 {
+    color: #050B20;
+    text-align: center;
+    font-family: "DM Sans";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1; /* 120% */
+    text-decoration: none;
+    margin-bottom: 0px;
+}
+
+.brand_card>a {
+    text-decoration: none;
+}
+.inner_brand_logo span img {
+    width: 118px;
+    margin: 0px auto;
+}
+
+.inner_brand_logo {
+    text-align: center;
+}
+
+.inner_brand_logo span {
+    text-align: center;
+}
+
+.brand_card_inner {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.heading_of_section {
+    display: flex;
+}
+.heading_of_section h2 {
+    color: #050B20;
+    font-family: "DM Sans";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1; /* 100% */
+    margin-bottom: 0;
+}
+
+.heading_of_section>span h2 span {
+    color: #E20926;
+    font-family: "DM Sans";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px;
+}
+
+.wrap_container {
+    border-bottom: 1px solid #DED9D9;
+}
+
+.heading_of_section span {
+    position: relative;
+}
+
+.heading_of_section>span h2::after {
+    content: '';
+    position: absolute;
+    background: #E20926;
+    height: 3px;
+    left: 0;
+    right: 0;
+    bottom: -16px;
+}
+.slider_controller {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    height: 100%;
+}
+
+.controll {
+    display: flex;
+    gap: 10px;
+}
+.wrap_container {
+    margin-bottom: 45px;
+    padding-bottom: 14px;
+}
+.brand_section {
+    padding-top: 70px;
+}
+.controll>button {
+    color: #050B20;
+    text-align: center;
+    font-family: "DM Sans";
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1; /* 100% */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.product_pocket_image {
+    width: 100%;
+    height: 226px;
+    overflow: hidden;
+}
+.product_sections_main_content a {
+    text-decoration: none !important;
+}
+.product_pocket_image img {
+    width: 100%;
+}
+
+.product_cards {
+    border-radius: 12px;
+    border: 1px solid #EAECF0;
+    background: #FFF;
+    padding: 12px;
+}
+
+.product_heading>h4 {
+    color: #23272F;
+    font-feature-settings: 'liga' off, 'clig' off;
+
+    /* Headline/H4 - 18px */
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+}
+.rattings>h5 {
+    color: var(--Neutral-800, #23272F);
+    font-feature-settings: 'liga' off, 'clig' off;
+
+    /* Text/T4 - 14px */
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px; /* 142.857% */
+    margin-bottom: 0;
+}
+
+.rattings {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+h4 {}
+
+.price_cd>h4>span {
+    color: var(--Neutral-800, #23272F);
+    font-feature-settings: 'liga' off, 'clig' off;
+
+    /* Text/T2 - 18px */
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+}
+.product_list_wrapers a{
+    text-decoration: none !important;
+}
+.price_cd>h4 {
+    color: #23272F;
+    font-feature-settings: 'liga' off, 'clig' off;
+
+    /* Button/B1 - 18px */
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+    margin-bottom: 0;
+}
+
+.product_heading>h4 {
+    margin-bottom: 0;
+}
+
+button.add_cart_buye {
+    width: 100%;
+    color: #23272F;
+    font-feature-settings: 'liga' off, 'clig' off;
+
+    /* Button/B3 - 14px */
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1; /* 171.429% */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 12px;
+    border: 1px solid rgba(7, 139, 38, 0.50);
+    background: #E8FFF8;
+
+    /* Shadow/xs */
+    box-shadow: 0 1px 2px 0 rgba(16, 24, 40, 0.05);
+    padding: 10px 16px;
+}
+
+.product_content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.inner_product_cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.product_pocket_image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.top_badge {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    left: 0;
+    right: 0;
+    padding: 0px 12px;
+}
+
+.product_cards {
+    position: relative;
+}
+
+.love_react>button {
+    border-radius: 38px;
+    border: 1px solid  #EAECF0;
+    color: #667085;
+    width: 30px;
+    height: 30px;
+    border-radius: 38px;
+    border: 1px solid #EAECF0;
+    background:  #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.left_bdg {
+    width: 65px;
+}
+
+.love_react button:hover {
+    background: #E20926;
+    color: #fff;
+    border: 1px solid #a9051a;
+    transition: 0.3s ease-in-out;
+}
+.model_card>.model_image {
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.model_card.for_bike{
+    height: 280px;
+}
+.model_card.for_bike {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 1px 1px 10px #0000001a;
+}
+.model_card.for_bike:hover {
+    box-shadow: 1px 1px 10px #0000002b;
+    transition: 0.5s ease-in-out;
+}
+.brand_card_inner.only_brands {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* styles for brand page */
+/* wrapper */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    min-width: 220px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    border-radius: 6px;
+    padding: 10px 0;
+    z-index: 999;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+}
+
+.dropdown-menu li {
+    list-style: none;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 10px 15px;
+    color: #23272F;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dropdown-menu li a:hover {
+    background: #f5f5f5;
+    padding-left: 20px;
+}
